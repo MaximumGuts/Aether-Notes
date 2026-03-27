@@ -1,0 +1,5 @@
+{
+  "name": "Aether Notes",
+  "description": "A minimalist, Notion-inspired notes app with Google Drive sync and Gemini AI integration.",
+  "requestFramePermissions": []
+}
